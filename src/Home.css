@@ -1,0 +1,32 @@
+.postPanel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  padding: 22px;
+  background: #0f172a;
+}
+
+.postCard {
+  width: 100%;
+  max-width: 560px;
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.35);
+}
+
+.postCard h2 {
+  margin: 0 0 12px;
+  font-family: 'Georgia', serif;
+  font-size: 1.4rem;
+  color: #c7d2fe;
+}
+
+.postCard p {
+  margin: 0;
+  color: #e2e8f0;
+  line-height: 1.7;
+  font-size: 0.98rem;
+}
